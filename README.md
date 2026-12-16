@@ -55,3 +55,15 @@ Each image is the official visual asset used by that hub's own README. Select an
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+---
+
+## Public Spider Web Connection
+
+- **Public directory:** [TRTT Voyage Spider Web](https://trtt-voyage.github.io/TRTT-Voyage-Publishing-Website/spider-web.html)
+- **Repository role:** Agent-work workspace within the TRTT Voyage ecosystem
+- **Directory relationship:** Public portfolio listing and navigation only.
+- **Technical dependency:** `false` — this listing does not establish runtime, API, shared-data, deployment, or automated workflow integration.
+- **Registry source:** [public-spider-web-graph.json](https://github.com/TRTT-VOYAGE/TheRules/blob/main/registry/public-spider-web-graph.json)
+
+The listing is a navigation reference only and does not establish agent execution, permissions, runtime integration, or production readiness. The directory link is a discovery aid, not a claim of production readiness, external validation, search ranking, or technical integration.
