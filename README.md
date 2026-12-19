@@ -9,7 +9,7 @@ TRTT VOYAGE 🚢
 🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅
 #Automated_GitOps_&_AI-Driven_Workflow
 #Headless_AI-Powered_Content_Pipeline
- reposited 100% for OS-Ai.
+This repository is dedicated to work supporting the DR-DK SOVEREIGN AI OS.
 
 ---
 
